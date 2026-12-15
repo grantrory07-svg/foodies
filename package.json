@@ -14,5 +14,10 @@
     "stripe": "^17.5.0",
     "@supabase/supabase-js": "^2.49.0",
     "@google/genai": "^0.3.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.7.0",
+    "@types/react": "^19.0.0",
+    "@types/node": "^22.0.0"
   }
 }
